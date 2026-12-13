@@ -1,5 +1,5 @@
 from datetime import datetime
-from config.config import FOLDER_DATA_FILE, FOLDER_PROCESSED_FILE, SAVE_DATA, SAVE_FILE, URL_BASE
+from fixtures.config import FOLDER_DATA_FILE, FOLDER_PROCESSED_FILE, SAVE_DATA, SAVE_FILE, URL_BASE
 import requests
 import pandas as pd
 import json
